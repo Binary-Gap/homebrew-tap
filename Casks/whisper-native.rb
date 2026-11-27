@@ -1,6 +1,6 @@
 cask "whisper-native" do
-  version "0.4.3"
-  sha256 "105d8a79d3fcad7573ef3fc6dbeab83a3d74f7c4335c8a755faf94ccc133120b"
+  version "0.4.4"
+  sha256 "8df9a1857a7a91a1bb6ca66f8399dc303a0f1669a4f9a1ae30a4e95718f762fd"
 
   url "https://github.com/Binary-Gap/whisper-native/releases/download/v#{version}/WhisperNative.dmg"
   name "WhisperNative"
